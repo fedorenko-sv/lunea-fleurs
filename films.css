@@ -1,0 +1,28 @@
+.hero :is(video,canvas),.banner video,#opening video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.hero :is(video,canvas){object-position:50% 44%}
+.hero .shade{background:linear-gradient(#2c0c2685,transparent 23%),linear-gradient(90deg,#31122c92,transparent 59%)}
+.hero .sky,.hero .moonlight,.hero .mist,.hero .silk{display:none}
+#scrollFilm{opacity:0}
+.journey.active .hero{position:sticky;top:0}
+.journey.active:after{content:'';display:block;height:var(--travel)}
+.banner{background:#12112a;min-height:47vw}
+.banner video{object-position:85% 33%}
+.banner>div{position:relative;z-index:1;pointer-events:none;text-shadow:0 2px 9px #08051c}
+.banner>div button{pointer-events:auto;text-shadow:none}
+#portal{left:84.9%;top:33.3%;width:15%;z-index:2}
+#opening video{display:block}
+#opening.arch video{object-position:85% center}
+#opening.letter{position:absolute;z-index:40;background:#392338}
+#opening.letter video{object-fit:contain}
+body:has(#opening){overflow:hidden}
+@media(min-width:701px) and (max-width:980px){.hero :is(video,canvas){object-position:65% 50%}.hero .shade{background:linear-gradient(90deg,#301226bd,transparent 80%)}}
+@media(max-width:700px){
+ .hero :is(video,canvas){height:455px;object-position:76% top}
+ .hero .shade{background:linear-gradient(#301527aa,transparent 18%,transparent 42%,#592538 64%,#703447)}
+ .banner video{height:370px;mask-image:linear-gradient(black 66%,transparent)}
+ #portal{top:122px;width:98px;left:calc(85% - 1px)}
+ #portal span{left:auto;right:0;translate:0}
+}
+.hero #scrollFilm{will-change:opacity}
+.journey.active .hero{isolation:isolate}
+html{scrollbar-gutter:stable}

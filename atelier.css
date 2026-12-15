@@ -1,0 +1,61 @@
+@font-face{font-family:CG;src:url(CormorantGaramond_400Regular.ttf);font-display:swap}
+@font-face{font-family:CG;src:url(CormorantGaramond_400Regular_Italic.ttf);font-style:italic;font-display:swap}
+@font-face{font-family:Jost;src:url(Jost_400Regular.ttf);font-display:swap}
+body{font-family:Jost,sans-serif;font-size:16px}
+.logo,h1,h2,h3,nav,.categories button,#feelings button,.secret .line,.menu .line{font-family:CG,Georgia,serif}
+.logo{font-size:48px;letter-spacing:-.05em}.logo sup{color:#ffdcba}
+h1,h2,h3{letter-spacing:-.035em;line-height:.96}h1{font-size:clamp(76px,7.45vw,154px)}h1 i{font-size:1.12em}
+header{inset-inline:5%}nav{font-size:clamp(17px,1.43vw,25px);letter-spacing:.028em;gap:2vw;text-shadow:0 2px 6px #260d20}
+nav>*{position:relative;text-shadow:inherit;white-space:nowrap;letter-spacing:inherit;padding:8px 0}
+nav a:first-child{border:0}nav>*:after{content:'';position:absolute;bottom:0;left:8%;width:84%;height:1px;background:#ffe3bf;scale:0 1;transition:scale .45s}
+nav a:first-child:after,nav>*:hover:after{scale:1}nav a:first-child:before{content:'✦';position:absolute;bottom:-6px;left:45%;font-size:10px;color:#ffe1c1}
+nav>*:first-letter{font-size:1.12em}
+.categories button{font-size:clamp(18px,1.6vw,27px)}.card h3{font-size:29px}header .flex{gap:17px}
+#sound{position:fixed;z-index:6;bottom:22px;right:22px;width:46px;height:46px;border-radius:50%;border:1px solid #ffedd9aa;background:#38172bbb;display:flex;align-items:center;justify-content:center;gap:3px;box-shadow:0 4px 16px #250a2433}
+#sound i{height:7px;background:#ffe0cc;width:2px;border-radius:3px}#sound i:nth-child(even){height:15px;animation-delay:-.25s}#sound i:nth-child(3){height:23px;animation-delay:-.55s}
+#sound[aria-pressed=true] i{animation-name:bars;animation-duration:.65s;animation-direction:alternate;animation-iteration-count:infinite}
+@keyframes bars{to{scale:1 .25}}
+#opening{position:fixed;inset:0;z-index:30;background:radial-gradient(#882944,#2c0f22);color:white;overflow:hidden;transition:opacity .55s}
+#opening canvas{width:100%;height:100%}#opening button{position:absolute;right:5%;bottom:6%;border:1px solid #fffa;border-radius:30px;padding:9px 22px;background:#37112877}
+#opening .logo{position:absolute;top:6%;left:5%}
+.dust,.petal,.silk,.mist{pointer-events:none;position:absolute}
+.dust{position:fixed;background:#ffe298;border-radius:50%;box-shadow:0 0 7px #ffe999;width:4px;height:4px;z-index:8}
+.petal{background:linear-gradient(130deg,#fff1d2,#f19799 60%,#c6536c);border-radius:98% 5% 90% 15%;width:19px;height:13px;animation:float 13s linear infinite;opacity:.72}
+@keyframes float{from{transform:translate(0,-6vh) rotate(0)}40%{transform:translate(-85px,36vh) rotateX(120deg) rotate(150deg)}to{transform:translate(56px,108vh) rotateX(350deg) rotate(495deg)}}
+.mist{left:-10%;width:120%;bottom:0;height:26%;background:radial-gradient(ellipse at 20% 85%,#ffb49766,transparent 34%),radial-gradient(ellipse at 76% 75%,#ffc3ac55,transparent 32%);transition:translate 1.8s;animation:drift 10s alternate infinite ease-in-out}
+@keyframes drift{to{transform:translateX(7%)}}
+.silk{width:48%;height:52%;top:-9%;right:-18%;stroke:none;filter:blur(.5px)}
+#feel{margin:8vw 0;color:#fff4eb;position:relative;isolation:isolate;border-radius:48% 48% 28px 28px/100px 100px 28px 28px;background:#561930;padding:90px 5% 50px;text-align:center;transition:background .9s}
+#feel:before{content:'';position:absolute;inset:0;border-radius:inherit;background:var(--scene) center/cover;opacity:.27;mix-blend-mode:luminosity;z-index:-1}
+#feel h2{font-size:clamp(43px,5vw,99px);margin:24px auto 34px}
+#feelings,#picks{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+#feelings button{font-size:21px;border:1px solid #fff9;border-radius:32px;padding:9px 21px}
+#feelings .chosen{background:#fff3e8;color:#43172b}
+#picks{gap:4%;margin-top:32px}#picks button{width:24%;font-size:17px}#picks img{display:block;width:100%;border-radius:50% 50% 12px 12px;margin:0 auto 10px;transition:transform 1s}
+.floating{position:absolute;width:18%;pointer-events:none;filter:drop-shadow(0 13px 15px #210c2844);animation:drift 6s infinite alternate}
+#portal{position:absolute;left:74.7%;top:33%;translate:-50% -50%;width:11%;aspect-ratio:1;border-radius:50%;box-shadow:0 0 45px #ffdfc8;animation:pulse 3s alternate infinite}
+#portal span{white-space:nowrap;position:absolute;top:110%;left:50%;translate:-50%;background:#151531ad;padding:6px 16px;border-radius:20px;letter-spacing:.05em}
+@keyframes pulse{to{box-shadow:0 0 70px 15px #ffcbb4aa}}
+.secret{background:linear-gradient(#0f1139aa,#111332f5),url(night.webp) 74% center/cover;color:#fff1df}.secret .line{font-size:24px;border-color:#fff4}.secret .line img{border-radius:50%}.secret .close{color:#43172b}
+#flowers{touch-action:none;cursor:grab}#flowers:active{cursor:grabbing}
+#flowers svg{overflow:visible}.swatches{display:flex;gap:10px}.swatches button{width:27px;height:27px;border:2px solid #fff7ee;box-shadow:0 0 0 1px #43172b22;border-radius:50%}.swatches [aria-pressed=true]{box-shadow:0 0 0 2px #43172b}
+.actions{display:flex;justify-content:center;gap:20px;font-size:15px;padding-top:9px}.actions button{text-decoration:underline;text-underline-offset:4px}.preview output{bottom:7%}
+#shareLayer{width:min(490px,94vw);padding:30px}#shareLayer label{display:block;margin:10px 0}#shareLayer input{font-size:14px;padding:6px 10px;margin-top:3px}#shareLayer canvas{width:175px;max-width:90%;display:block;margin:auto}#shareLayer p{margin:8px auto;font-size:15px}.postcard{text-align:center}.postcard img{max-width:100%;max-height:34vh;border-radius:18px}.postcard p{white-space:pre-wrap;overflow-wrap:anywhere;font:italic 26px CG}
+@media(max-width:1100px){nav{gap:1.5vw;font-size:17px}.logo{font-size:39px}}
+@media(max-width:700px){h1{font-size:58px}.logo{font-size:34px}.categories button{font-size:17px}.card h3{font-size:22px}.silk{display:none}#feel{padding:72px 4% 32px;border-radius:160px 160px 20px 20px/65px 65px 20px 20px;margin-top:70px}#feelings{gap:6px}#feelings button{font-size:18px;padding:7px 12px}#picks button{width:30%;font-size:14px}#portal{left:calc(78% - 30px);top:122px;width:98px}.preview output{bottom:2%}.actions{padding-top:6px}#sound{bottom:12px;right:12px}.options .row{margin-top:14px}.controls .pill{margin-top:6px}footer{padding-bottom:75px}}
+.petal{transition:translate 1.4s}.hero header{z-index:4}.intro{z-index:2}#atmos{position:absolute;inset:0;overflow:hidden;pointer-events:none;border-radius:inherit}
+#atmos i{position:absolute;top:24%;left:10%;animation:drift 5s infinite alternate}
+#atmos i:nth-child(2){left:80%;top:30%;animation-delay:-3s}#atmos i:nth-child(3){left:68%;top:12%;animation-delay:-1s}
+.candle i{width:12px;height:26px;border-radius:90% 15% 70% 40%;background:#ffde9a;box-shadow:0 0 35px 9px #ffa459;animation:pulse 2s infinite alternate!important}
+.meteor i{width:110px;height:2px;background:linear-gradient(90deg,transparent,white);animation:shoot 4s infinite!important}
+@keyframes shoot{from{transform:rotate(145deg) translateX(-190px)}50%,to{transform:rotate(145deg) translateX(250px);opacity:0}}
+.fog i,.dawn i{width:90%;height:64%;background:radial-gradient(ellipse,#fff9,transparent 65%);filter:blur(16px)}
+.dawn i{background:radial-gradient(ellipse,#ffce6d99,transparent 65%)}
+.wing i:before,.wing i:after{content:'';display:inline-block;width:15px;height:21px;background:#ffe8b5;border-radius:85% 12%;transform-origin:right;animation:bars .55s infinite alternate}.wing i:after{rotate:90deg;transform-origin:center}
+dialog.studio{transform:none;animation:none}.preview{isolation:isolate}#flowers:active img{transition:none}
+.envelope{position:absolute;inset:0;z-index:10;text-align:center;background:linear-gradient(#280f31ab,#251535ec),url(night.webp) center/cover;color:#fff4ea;overflow:auto;padding:6% 8%;animation:rise .75s both}
+.envelope h2{max-width:550px;margin:18px auto;font-size:clamp(28px,4vw,47px)}.envelope .mini{width:min(32dvh,75%);height:auto;aspect-ratio:1;margin:auto;background:#ffe5d9;border-radius:50%}.envelope p{margin:12px auto;max-width:440px;overflow-wrap:anywhere;white-space:pre-wrap;font:italic 24px CG}.envelope .pill{max-width:300px;background:#ffe5d9;color:#471e32}
+.studio .close{z-index:15}.studio:has(.envelope) .workshop{visibility:hidden}
+#recordVoice{margin:10px 0;color:#762a44}#listen audio{display:block}
+@media(min-width:951px) and (max-width:1130px){header{inset-inline:3%}nav{gap:1.2vw;font-size:16px}}
+@media(max-width:700px){.controls h2{font-size:21px}.actions{font-size:14px}.categories button{min-width:105px}header .flex{gap:14px}}

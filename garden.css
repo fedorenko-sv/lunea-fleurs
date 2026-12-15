@@ -1,0 +1,32 @@
+body{background:linear-gradient(to bottom,#fff5ee 0 var(--dawn,650px),#f5d9d9 calc(var(--dawn,650px) + 145px),#422e52 var(--dusk,1200px),#201d40 78%,#090f28 100%);isolation:isolate}
+.moonlight,.starscape{position:absolute;inset:0;pointer-events:none}
+.moonlight{background:linear-gradient(transparent 65%,#211635bb),url(night.webp) center/cover;opacity:var(--blue,0)}
+.starscape{position:fixed;z-index:-1;overflow:hidden;opacity:var(--night,0)}
+.starscape i{position:absolute;background:#fff2db;border-radius:100%;box-shadow:0 0 7px #ffdbfe;animation:shine 3s alternate infinite}
+#catalog{color:#fff7ed}#catalog .eyebrow,#catalog h2,#filters{color:#401e37}
+.filters button{background:#ffefe8aa}.filters button.active{background:#501f38}
+#filters{margin-bottom:38px}.card .dark,.banner .pill{background:#fff1e9;color:#481e32}.card .like{color:#481e32}.card .photo{box-shadow:0 12px 25px #160a2c25}
+.banner{position:relative;background:linear-gradient(90deg,#090e28aa,transparent 65%),url(night.webp) center/cover;color:#fff4ea;min-height:43vw;margin:55px 0 0;border-radius:0;mask-image:linear-gradient(transparent,#000 14%,#000 90%,transparent)}
+.banner div{padding:0}.banner>div{padding:90px 8%}.banner h2 i{color:#f4c8dd}footer{background:#090f28}
+dialog.studio{width:min(980px,96vw);padding:0;overflow:hidden;max-height:94dvh;color:#401d30}
+.workshop{display:grid;grid-template-columns:1.04fr 1fr;height:min(730px,93dvh)}
+.preview{background:radial-gradient(ellipse at 48% 38%,#fff5eb 0%,#edc9c5 64%,#c995a1);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.preview:before{content:'';position:absolute;inset:9% 6% 6%;border-radius:230px 230px 15px 15px;border:1px solid #fff9}
+.preview .eyebrow,.preview output{position:absolute;top:5%;font-size:11px;letter-spacing:2px}.preview output{top:auto;bottom:9%;letter-spacing:1px}
+.arrangement{width:100%;aspect-ratio:1;position:relative;max-width:65dvh;filter:drop-shadow(0 10px 9px #60383640)}
+.arrangement svg,.arrangement img{position:absolute;inset:0;width:100%;height:auto;stroke:none}
+.arrangement img{inset:auto;translate:-50% -50%;transition:left .45s,top .45s,width .45s;animation:unfold .55s both;filter:drop-shadow(0 4px 4px #46112655)}
+@keyframes unfold{from{scale:.1;opacity:0;transform:translateY(-65px) rotate(-35deg)}75%{scale:1.06}to{scale:1;opacity:1}}
+.emptyHint{position:absolute;bottom:17%;text-align:center;line-height:1.45;padding:0 16px}
+.controls{display:flex;flex-direction:column;min-height:0;padding:24px 28px 18px}.controls h2{font-size:31px;margin:0 20px 14px 0}
+.options{overflow:auto;min-height:0;scrollbar-width:thin;padding-right:6px;flex:1}
+.options .line{padding:6px 0}.options img{object-fit:contain;width:49px;height:49px}.options .qty button{width:36px;height:36px}.options .qty button:disabled{opacity:.35}
+.options small{margin:2px 0 0}.options textarea{resize:none;margin-top:12px}
+.studio .close{background:#fff8f1}.options .row{margin-top:10px}.mini{position:relative;width:60px;height:60px;flex:none;border-radius:10px;background:#f2dad3}.line .mini img{height:auto;object-fit:contain;border-radius:0}
+@media(max-width:700px){
+.moonlight{background:url(night.webp) 77% top/auto 455px no-repeat}
+.banner{background:linear-gradient(transparent 34%,#10132e 61%),url(night.webp) 78% top/auto 370px no-repeat}.banner>div{padding:300px 6% 58px}.banner p{font-size:14px}
+.workshop{display:flex;flex-direction:column;height:94dvh}.preview{height:36dvh;flex:none}.preview .eyebrow,.preview:before{display:none}.preview output{bottom:4%;font-size:12px;background:#fff6eccc;padding:4px 10px;border-radius:30px}
+.preview .arrangement{width:min(34dvh,90vw);margin-bottom:10px}.emptyHint{bottom:12%;font-size:14px}.controls{padding:12px 16px;flex:1}.controls h2{font-size:24px;margin:0 0 5px}.options .line{padding:5px 0}.options img{height:40px;width:40px}.controls .pill{margin-top:9px;min-height:42px;height:44px}.options select{font-size:14px}.options textarea{font-size:16px}
+}
+@media(max-height:500px) and (orientation:landscape){.workshop{display:grid;grid-template-columns:42% 58%}.preview{height:100%}.controls{padding:10px 15px}.controls h2{font-size:22px}.controls .pill{min-height:36px;height:36px}.preview output{bottom:2%}}
